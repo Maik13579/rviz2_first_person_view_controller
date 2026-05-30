@@ -1,0 +1,12 @@
+<library path="rviz2_first_person_view_controller">
+  <class
+    name="rviz2_first_person_view_controller/FirstPerson"
+    type="rviz2_first_person_view_controller::FirstPersonViewController"
+    base_class_type="rviz_common::ViewController"
+  >
+    <description>
+      First-person RViz camera with left-drag mouse look, WASD planar
+      movement, Space/Shift vertical movement, and mouse-wheel speed control.
+    </description>
+  </class>
+</library>
